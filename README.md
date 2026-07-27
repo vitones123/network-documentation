@@ -34,7 +34,7 @@ network-documentation/
 
 ## 📚 Documentação
 
-Configurações de firewall relacionadas em [fortigate-notes](https://github.com/vitones123/fortigate-notes).
+Configurações de firewall relacionadas em [fortigate-notes](https://github.com/vitorcardoso-ti/fortigate-notes).
 
 ## 🗺️ Roadmap Futuro
 
